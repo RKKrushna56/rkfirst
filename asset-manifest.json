@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/rkfirst/static/css/main.f855e6bc.css",
+    "main.js": "/rkfirst/static/js/main.d0374fa5.js",
+    "static/js/453.95fa5176.chunk.js": "/rkfirst/static/js/453.95fa5176.chunk.js",
+    "index.html": "/rkfirst/index.html",
+    "main.f855e6bc.css.map": "/rkfirst/static/css/main.f855e6bc.css.map",
+    "main.d0374fa5.js.map": "/rkfirst/static/js/main.d0374fa5.js.map",
+    "453.95fa5176.chunk.js.map": "/rkfirst/static/js/453.95fa5176.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.d0374fa5.js"
+  ]
+}
